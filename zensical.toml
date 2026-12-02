@@ -178,6 +178,9 @@ nav = [
       { "Cognitect Labs" = "testing/test-runners/congnitect-labs-test-runner.md" },
       { "Example Projects" = "testing/test-runners/example-projects.md" },
     ] },
+    { "Performance Testing" = [
+      "testing/performance/index.md",
+    ] },
   ] },
   { "Clojure Spec" = [
     "clojure-spec/index.md",

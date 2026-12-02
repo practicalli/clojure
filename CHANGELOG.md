@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Added
+
+- docs(testing): ✨ started performance testing section
+
 ### Changed
 
 - ci(zensical): ⬆️ update uv to 10.2.0

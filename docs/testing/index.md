@@ -24,12 +24,14 @@ Define specifications for functions to validate the correct form of values are p
 
 ## Performance testing
 
-Test individual expressions through to application and load testing one or more services.
+Test individual expressions through using the `time` function for rough results and `criterion` community library for a realistic measure of performance.
 
-* time - simple results of evaluating an expression
-* criterion - a realistic measure of performance for clojure expressions
-* [Gatling](https://gatling.io/) - open source & commercial load test tool for web applications
-* [clj-gatling](https://github.com/mhjort/clj-gatling) - wrapper around Gatling which enables tests to be expressed in Clojure.
+Test the load a system can handle using [Gatling](https://gatling.io/), an open source & commercial load test tool for web applications. [clj-gatling](https://github.com/mhjort/clj-gatling) provides a Clojure wrapper around Gatling to express tests in Clojure.
+
+Profile the performance of your system before investing significant time optimising performance, to ensure that time provides the most value. [Clojure Goes Fast clj-async-profiler](https://clojure-goes-fast.com/kb/profiling/clj-async-profiler/) provides an interactive flame graph to identify critical paths and performance issues.
+
+[Clojure Goes Fast - docs and tools](https://clojure-goes-fast.com/){target=_blank .md-button}
+
 
 ## Behaviour Driven Development frameworks
 
