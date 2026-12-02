@@ -7,7 +7,11 @@
 - docs(testing): ✨ started performance testing section
 - docs(testing): ♻️ move example projects under unit-testing
 - build(zensical): 🔗 page nav icons for testing section
+- ci(zensical): ⬆️ update to latest setup-uv release
 
+| :name              | :current                                 | :latest                                  |
+|--------------------|------------------------------------------|------------------------------------------|
+| astral-sh/setup-uv | 68559e99cc807c1eb7e9238fd43a15bba460eec2 | 36300bab3f61b84e19f32b6bd26b7897f3c7e951 |
 
 
 ### Changed
