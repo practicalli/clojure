@@ -1,3 +1,7 @@
+---
+icon: lucide/settings
+---
+
 # Aero
 
 [juxt/aero](https://github.com/juxt/aero) is used to read the kaocha configuration, so reader literals such as #env, #merge, #ref, and #include can be used.

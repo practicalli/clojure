@@ -1,3 +1,7 @@
+---
+icon: lucide/circle-fading-play
+---
+
 # Cognitect Labs Test Runner
 
 Cognitect Labs test-runner is a test runner for Clojure projects defined with `deps.edn` and using `clojure.test` library which is part of the Clojure standard library.

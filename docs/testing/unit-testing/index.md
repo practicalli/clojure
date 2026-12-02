@@ -1,3 +1,7 @@
+---
+icon: lucide/flask-conical
+---
+
 # Clojure Unit Testing
 
 ![REPL Driven development and Unit testing in Clojure](https://raw.githubusercontent.com/practicalli/graphic-design/live/clojure/repl-tdd-flow.png){align=right loading=lazy style="height:150px"}

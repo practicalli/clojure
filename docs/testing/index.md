@@ -1,4 +1,8 @@
-# Testing in Clojure
+---
+icon: lucide/flask-conical
+---
+
+# Testing Clojure Code and Systems
 
 Testing is supported in Clojure with a range of testing libraries and test runners.
 

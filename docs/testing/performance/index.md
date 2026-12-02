@@ -1,3 +1,7 @@
+---
+icon: lucide/circle-gauge
+---
+
 # Performance Testing
 
 

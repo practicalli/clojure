@@ -1,3 +1,7 @@
+---
+icon: lucide/settings-2
+---
+
 # Test Selectors
 
 As a project grows in scope its important that tests continue to run quickly.  Test runs which take a noticeable time to complete diminish the motivation to run tests frequently.

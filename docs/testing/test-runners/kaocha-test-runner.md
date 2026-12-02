@@ -1,3 +1,7 @@
+---
+icon: lucide/circle-fading-play
+---
+
 # LambdaIsland Kaocha Test Runner
 
 [:fontawesome-brands-github: lambdaisland/kaocha](https://github.com/lambdaisland/kaocha) (cow-cha) is a comprehensive test runner that support unit testing and `clojure.spec` generative testing.  Clojure and ClojureScript languages are supported.

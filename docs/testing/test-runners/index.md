@@ -1,3 +1,7 @@
+---
+icon: lucide/circle-fading-play
+---
+
 # Test Runners
 
 A test runner is used to run one or more unit tests in a project and report the results.  When there are failing tests, a test runners show details of how the failing test, showing actual and expected values.

@@ -1,4 +1,8 @@
-# Writing Unit Tests with clojure.test
+---
+icon: lucide/feather
+---
+
+# Writing Unit Tests
 
 Unit tests are centered on assertions, testing if something returns a true or false value.
 

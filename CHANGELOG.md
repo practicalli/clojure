@@ -6,6 +6,9 @@
 
 - docs(testing): ✨ started performance testing section
 - docs(testing): ♻️ move example projects under unit-testing
+- build(zensical): 🔗 page nav icons for testing section
+
+
 
 ### Changed
 
