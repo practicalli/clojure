@@ -2,31 +2,35 @@
 
 ## Unreleased
 
+## 2026-12-02
+
 ### Added
 
-- docs(testing): ✨ started performance testing section
-- docs(testing): ♻️ move example projects under unit-testing
 - build(zensical): 🔗 page nav icons for testing section
+- docs(testing): ✨ started performance testing section
+
+
+### Changed
+
+- build(make): 🔧 `deps-update` & `deps-upgrade` tasks
+- build(make): 🔧 `deps-update` & `deps-upgrade` tasks
+- build(make): 🔧 `git-sr` & `git-rebase` tasks for mgitstatus
+- build(zensical): ✏️ update announcement content
+- build(zensical): 🔧 switch to `zensical.toml` configuration
+- docs(clojure-cli): ✏️ update hot-load content & examples for Clojure 0.12
+- docs(editors): ♻️ enhance clojure lsp page
+- docs(editors): ♻️ enhance editor overview page
+- docs(intro): ✏️ update navigation keys information
+- docs(testing)!: ♻️ move example projects under unit-testing
+
+- ci(zensical): ⬆️ update uv to 10.2.0
+- ci(zensical): ⬆️ update uv to 10.3.3 release
 - ci(zensical): ⬆️ update to latest setup-uv release
 
 | :name              | :current                                 | :latest                                  |
 |--------------------|------------------------------------------|------------------------------------------|
 | astral-sh/setup-uv | 68559e99cc807c1eb7e9238fd43a15bba460eec2 | 36300bab3f61b84e19f32b6bd26b7897f3c7e951 |
 
-
-### Changed
-
-- ci(zensical): ⬆️ update uv to 10.2.0
-- build(make): 🔧 `deps-update` & `deps-upgrade` tasks
-- build(zensical): ✏️ update announcement content
-- build(make): 🔧 `deps-update` & `deps-upgrade` tasks
-- build(make): 🔧 `git-sr` & `git-rebase` tasks for mgitstatus
-- build(zensical): 🔧 switch to `zensical.toml` configuration
-- docs(clojure-cli): ✏️ update hot-load content & examples for Clojure 0.12
-- docs(intro): ✏️ update navigation keys information
-- ci(zensical): ⬆️ update uv to 10.3.3 release
-- docs(editors): ♻️ enhance editor overview page
-- docs(editors): ♻️ enhance clojure lsp page
 
 ## 2026-08-22
 
