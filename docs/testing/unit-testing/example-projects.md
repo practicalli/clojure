@@ -1,3 +1,7 @@
+---
+icon: lucide/folder-git
+---
+
 # Example projects
 
 * [TDD Kata: Recent Song-list](../../simple-projects/tdd-kata/recent-song-list.md) - simple tests examples

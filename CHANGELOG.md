@@ -5,6 +5,7 @@
 ### Added
 
 - docs(testing): ✨ started performance testing section
+- docs(testing): ♻️ move example projects under unit-testing
 
 ### Changed
 

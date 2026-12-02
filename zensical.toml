@@ -169,6 +169,7 @@ nav = [
       { "Writing Tests" = "testing/unit-testing/writing-unit-tests.md" },
       { "Fixtures" = "testing/unit-testing/fixtures.md" },
       { "Test Selectors" = "testing/unit-testing/test-selectors.md" },
+      { "Example Projects" = "testing/unit-testing/example-projects.md" },
       # <!-- - [TDD Kata: Recent Song-ltesting/unit-testing/tdd-kata/recent-song-list.md -->
       # <!-- - testing/unit-testing/clojure-test-expectations.md -->
     ] },
@@ -176,7 +177,6 @@ nav = [
       "testing/test-runners/index.md",
       { "Kaocha" = "testing/test-runners/kaocha-test-runner.md" },
       { "Cognitect Labs" = "testing/test-runners/congnitect-labs-test-runner.md" },
-      { "Example Projects" = "testing/test-runners/example-projects.md" },
     ] },
     { "Performance Testing" = [
       "testing/performance/index.md",
