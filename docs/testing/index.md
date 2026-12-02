@@ -8,12 +8,13 @@ Testing is supported in Clojure with a range of testing libraries and test runne
 
 ## Unit Test
 
-The unit of test in Clojure is the function, so functions are defined that test other functions.
+The unit of test in Clojure is the function. Each public function has a corresponding test function as a general rule.
 
-clojure.test namespace is part of the Clojure standard library and provides assertion based testing and functions to run tests.
+`clojure.test` namespace is part of [the Clojure standard library](../reference/standard-library/) and provides assertion based testing and functions to run tests.
 
 [Practicalli Unit Testing Guide](unit-testing/){.md-button}
 [Using Test Runners](test-runners/){.md-button}
+[Selective Test Run (Test Selectors)](./unit-testing/test-selectors.md){.md-button}
 
 ## Generative testing
 
@@ -35,6 +36,8 @@ Test the load a system can handle using [Gatling](https://gatling.io/), an open 
 Profile the performance of your system before investing significant time optimising performance, to ensure that time provides the most value. [Clojure Goes Fast clj-async-profiler](https://clojure-goes-fast.com/kb/profiling/clj-async-profiler/) provides an interactive flame graph to identify critical paths and performance issues.
 
 [Clojure Goes Fast - docs and tools](https://clojure-goes-fast.com/){target=_blank .md-button}
+
+
 
 
 ## Behaviour Driven Development frameworks

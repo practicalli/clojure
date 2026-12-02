@@ -11,8 +11,11 @@ Fixtures allow you to run code before and after tests, to set up the context in 
 
 Slow running unit tests lead to unit tests not being run so often and therefore limit their value.
 
-!!! HINT "Organise tests with test selectors"
-    Tests with fixtures may be slower to run so separate them by [using a test selector](test-selectors.md), a piece of meta data attached to a `deftest` definition. For example, add the `^:persistence` meta data to test that require database fixtures  (deftest ^:database db-bulk-upload).  The test runner can be instructed to skip or focus on tests with specific meta data.
+??? HINT "Group tests with Selectors"
+    If tests with fixtures are slower to run, [separate those tests using a test selector](test-selectors.md).
+
+    For example, add the `^:persistence` meta data to test that require database fixtures `(deftest ^:database db-bulk-upload)`.  The test runner can be instructed to skip or focus on tests with specific meta data.
+
 
 ## Defining a fixture
 
